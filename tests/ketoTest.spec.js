@@ -3,6 +3,7 @@ import { landingPage } from '../pageObjects.js/landingPage'
 import { gender } from '../pageObjects.js/gender';
 import { ketoDiet } from '../pageObjects.js/ketoDiet';
 import { informationPage } from '../pageObjects.js/informationPage';
+import { mealPreparation } from '../pageObjects.js/mealPreparation';
 
 test.describe("Keto Test",()=>{
 
@@ -11,6 +12,7 @@ test.describe("Keto Test",()=>{
        const genderPage=new gender(page);
        const diet=new ketoDiet(page);
        const inform=new informationPage(page);
+       const mealTime=new mealPreparation(page)
 
        // landing page
 
@@ -26,6 +28,8 @@ test.describe("Keto Test",()=>{
        
        //information
        await inform.gotItobutton();
+       //meal preparation time
+       await mealTime.oneHourOption();
     
     })
 
