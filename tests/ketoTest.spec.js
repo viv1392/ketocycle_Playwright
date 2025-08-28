@@ -4,6 +4,8 @@ import { gender } from '../pageObjects.js/gender';
 import { ketoDiet } from '../pageObjects.js/ketoDiet';
 import { informationPage } from '../pageObjects.js/informationPage';
 import { mealPreparation } from '../pageObjects.js/mealPreparation';
+import { Meat } from '../pageObjects.js/Meat';
+import { ingredients } from '../pageObjects.js/ingredients';
 
 test.describe("Keto Test",()=>{
 
@@ -13,6 +15,8 @@ test.describe("Keto Test",()=>{
        const diet=new ketoDiet(page);
        const inform=new informationPage(page);
        const mealTime=new mealPreparation(page)
+       const meat =new Meat(page);
+       const ingre=new ingredients(page);
 
        // landing page
 
@@ -28,8 +32,16 @@ test.describe("Keto Test",()=>{
        
        //information
        await inform.gotItobutton();
+
        //meal preparation time
        await mealTime.oneHourOption();
+
+       // Meat section
+       await meat.vegetarianOption();
+
+       //ingredients Options
+       await ingre.multipleOptionsIngredients();
+
     
     })
 

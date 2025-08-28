@@ -14,5 +14,8 @@ class basePage{
     async isVisible(text){
        return await this.page.isVisible(text)
     }
+    async waitTime(x){
+        this.page.waitForTimeOut(x);
+    }
 }
 module.exports={basePage};

@@ -12,6 +12,8 @@ class landingPage extends basePage{
     }
     async takequiz(){
         await this.click(this.takeQuiz);
+        //waitTime(2000);
+        
     }
 
 }
