@@ -6,6 +6,8 @@ import { informationPage } from '../pageObjects.js/informationPage';
 import { mealPreparation } from '../pageObjects.js/mealPreparation';
 import { Meat } from '../pageObjects.js/Meat';
 import { ingredients } from '../pageObjects.js/ingredients';
+import { promiseHooks } from 'v8';
+import { physicallyActive } from '../pageObjects.js/physicallyActive';
 
 test.describe("Keto Test",()=>{
 
@@ -17,6 +19,7 @@ test.describe("Keto Test",()=>{
        const mealTime=new mealPreparation(page)
        const meat =new Meat(page);
        const ingre=new ingredients(page);
+       const active=new physicallyActive(page);
 
        // landing page
 
@@ -41,6 +44,9 @@ test.describe("Keto Test",()=>{
 
        //ingredients Options
        await ingre.multipleOptionsIngredients();
+
+       //physically Active
+       await active.lightModeOption();
 
     
     })
