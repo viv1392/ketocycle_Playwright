@@ -8,6 +8,10 @@ import { Meat } from '../pageObjects.js/Meat';
 import { ingredients } from '../pageObjects.js/ingredients';
 import { promiseHooks } from 'v8';
 import { physicallyActive } from '../pageObjects.js/physicallyActive';
+import { loseWeight } from '../pageObjects.js/loseWeight';
+import { followingDisease } from '../pageObjects.js/followingDisease';
+import { Measurements } from '../pageObjects.js/Measurements';
+import { userData } from '../UserData/userData';
 
 test.describe("Keto Test",()=>{
 
@@ -20,6 +24,9 @@ test.describe("Keto Test",()=>{
        const meat =new Meat(page);
        const ingre=new ingredients(page);
        const active=new physicallyActive(page);
+       const weightGoal=new loseWeight(page);
+       const disease=new followingDisease(page);
+       const measurement=new Measurements(page);
 
        // landing page
 
@@ -48,6 +55,14 @@ test.describe("Keto Test",()=>{
        //physically Active
        await active.lightModeOption();
 
+       //weight Goal
+       await weightGoal.loseWeightOption();
+
+       //following Disease
+       await disease.diabetesOption();  
+
+       //Measurements Metric Data
+      await measurement.MetricDataOption(userData.age,userData.height,userData.currWeight,userData.targetWeight);
     
     })
 
