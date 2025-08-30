@@ -12,6 +12,7 @@ import { loseWeight } from '../pageObjects.js/loseWeight';
 import { followingDisease } from '../pageObjects.js/followingDisease';
 import { Measurements } from '../pageObjects.js/Measurements';
 import { userData } from '../UserData/userData';
+import { personalizedKetoDiet } from '../pageObjects.js/personalizedKetoDiet';
 
 test.describe("Keto Test",()=>{
 
@@ -27,6 +28,7 @@ test.describe("Keto Test",()=>{
        const weightGoal=new loseWeight(page);
        const disease=new followingDisease(page);
        const measurement=new Measurements(page);
+       const personalizedKetoDietPage=new personalizedKetoDiet(page);
 
        // landing page
 
@@ -63,6 +65,12 @@ test.describe("Keto Test",()=>{
 
        //Measurements Metric Data
       await measurement.MetricDataOption(userData.age,userData.height,userData.currWeight,userData.targetWeight);
+
+        //Measurements Imperial Data 
+        //await measurement.ImperialDataOption(userData.DataImperail.Age,userData.DataImperail.ft,userData.DataImperail.inch,userData.DataImperail.currWeight,userData.DataImperail.targetWeight);
+
+        //Personalized Keto Diet Page
+        await personalizedKetoDietPage.getPlan();
     
     })
 

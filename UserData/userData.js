@@ -5,8 +5,11 @@ module.exports = {
     currWeight: "80",
     targetWeight: "70",
   },
-/*  invalidData: {
-    username: 'wronguser',
-    password: 'wrongpass'
-  }*/
+  DataImperail: {
+    Age: '40',
+    ft: '5',
+    inch: '11',
+    currWeight: '200',
+    targetWeight: '150',
+  }
 };
