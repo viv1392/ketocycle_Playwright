@@ -6,7 +6,6 @@ import { informationPage } from '../pageObjects.js/informationPage';
 import { mealPreparation } from '../pageObjects.js/mealPreparation';
 import { Meat } from '../pageObjects.js/Meat';
 import { ingredients } from '../pageObjects.js/ingredients';
-import { promiseHooks } from 'v8';
 import { physicallyActive } from '../pageObjects.js/physicallyActive';
 import { loseWeight } from '../pageObjects.js/loseWeight';
 import { followingDisease } from '../pageObjects.js/followingDisease';
