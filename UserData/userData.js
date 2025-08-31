@@ -4,6 +4,7 @@ module.exports = {
     height: "180",
     currWeight: "80",
     targetWeight: "70",
+    email: "vivek@google.com"
   },
   DataImperail: {
     Age: '40',

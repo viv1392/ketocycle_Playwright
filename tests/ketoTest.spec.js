@@ -12,6 +12,8 @@ import { followingDisease } from '../pageObjects.js/followingDisease';
 import { Measurements } from '../pageObjects.js/Measurements';
 import { userData } from '../UserData/userData';
 import { personalizedKetoDiet } from '../pageObjects.js/personalizedKetoDiet';
+const { EmailPage } = require('../pageObjects.js/EmailPage');
+const { recievePlan } = require('../pageObjects.js/recievePlan');
 
 test.describe("Keto Test",()=>{
 
@@ -28,6 +30,8 @@ test.describe("Keto Test",()=>{
        const disease=new followingDisease(page);
        const measurement=new Measurements(page);
        const personalizedKetoDietPage=new personalizedKetoDiet(page);
+       const emailPage=new EmailPage(page);
+       const recievePlanPage=new recievePlan(page);
 
        // landing page
 
@@ -70,6 +74,14 @@ test.describe("Keto Test",()=>{
 
         //Personalized Keto Diet Page
         await personalizedKetoDietPage.getPlan();
+
+        // email page
+        
+        await emailPage.enterEmail(userData.email); 
+
+        // recieve Plan page
+        await recievePlanPage.getPlan("Receive my plan");
+
     
     })
 

@@ -11,8 +11,8 @@ class basePage{
     async fill(selector,text){
        return await this.page.fill(selector,text);
     }
-    async isVisible(text){
-       return await this.page.isVisible(text)
+    async isVisible(selector,text){
+       return await this.page.isVisible(selector,text)
     }
     async waitTime(x){
         this.page.waitForTimeOut(x);
