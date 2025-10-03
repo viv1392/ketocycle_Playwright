@@ -4,6 +4,7 @@ class basePage{
     }
     async navigation(url){
        await this.page.goto(url)
+       //await this.page.waitLoadState('networkidle');
     }
     async click(selector){
         await this.page.click(selector);

@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "test:ci": "playwright test --reporter=list",
+    "allure:generate": "allure generate --clean allure-results -o allure-report || true",
+    "allure:open": "allure open allure-report"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -11,6 +16,7 @@
   "devDependencies": {
     "@playwright/test": "^1.55.0",
     "@types/node": "^24.3.0",
-    "allure-playwright": "^3.3.3"
+    "allure-playwright": "^3.3.3",
+    "allure-commandline": "^2.17.2"
   }
 }
