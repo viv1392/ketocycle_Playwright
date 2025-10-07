@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10274","Test One","webkit","Tue Oct 07 11:32:16 UTC 2025","passed","Tue Oct 07 11:32:26 UTC 2025","Keto Test","ketoTest.spec.js","",""
+"","14989","should complete the personalized keto quiz and receive a plan","chromium","Tue Sep 30 04:15:11 UTC 2025","failed","Tue Sep 30 04:15:26 UTC 2025","KetoCycle - E2E flow","","",""
+"","4918","Test One","chromium","Tue Oct 07 11:31:59 UTC 2025","passed","Tue Oct 07 11:32:04 UTC 2025","Keto Test","ketoTest.spec.js","",""
+"","17309","Complete personalized keto quiz and receive plan (E2E)","chromium","Tue Sep 30 04:37:35 UTC 2025","failed","Tue Sep 30 04:37:52 UTC 2025","KetoCycle - E2E flow","","",""
+"","8391","Test One","firefox","Tue Oct 07 11:32:06 UTC 2025","passed","Tue Oct 07 11:32:14 UTC 2025","Keto Test","ketoTest.spec.js","",""
+"","16283","should complete the personalized keto quiz and receive a plan","firefox","Tue Sep 30 04:15:08 UTC 2025","failed","Tue Sep 30 04:15:24 UTC 2025","KetoCycle - E2E flow","","",""
+"","13889","should complete the personalized keto quiz and receive a plan","webkit","Tue Sep 30 04:15:09 UTC 2025","failed","Tue Sep 30 04:15:23 UTC 2025","KetoCycle - E2E flow","","",""
